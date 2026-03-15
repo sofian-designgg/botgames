@@ -1,0 +1,19 @@
+# Ne pas inclure le site (il a son propre repo)
+gamesite/
+
+# Dépendances
+node_modules/
+
+# Secrets
+.env
+.env.local
+.env.*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
